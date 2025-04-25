@@ -48,9 +48,9 @@ def run_simulation(cfg):
 @hydra.main(config_path="configs", config_name="config", version_base=None)
 def run(cfg: DictConfig) -> None:
     # print config
-    #print(OmegaConf.to_yaml(cfg, resolve=False))
-    #hydra_cfg = hydra.core.hydra_config.HydraConfig.get()
-    #print(OmegaConf.to_yaml(hydra_cfg, resolve=False))
+    # print(OmegaConf.to_yaml(cfg, resolve=False))
+    # hydra_cfg = hydra.core.hydra_config.HydraConfig.get()
+    # print(OmegaConf.to_yaml(hydra_cfg, resolve=False))
 
     # initialize random number generator
     random.seed(cfg.seed)
@@ -59,6 +59,7 @@ def run(cfg: DictConfig) -> None:
     if os.path.exists("oom.csv"):
         os.remove("oom.csv")
 
+    print(f">>fth cfg:{cfg}")
     run_simulation(cfg)
 
 

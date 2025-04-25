@@ -24,6 +24,7 @@ def init_trace(cfg):
 
 
 def init_hardware_repo(cfg):
+    # print(">>fth ")
     processors_path = os.path.join(get_original_cwd(),
                                    cfg.hardware_repo.processors)
     interconnects_path = os.path.join(get_original_cwd(),
