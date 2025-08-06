@@ -7,3 +7,7 @@ traces/
 code_distributions.csv
 conv_distributions.csv
 
+# Added rule to ignore all *fth.py files
+*fth.py
+# Added rule to recursively ignore all *fth.py files in all directories
+**/*fth.py
